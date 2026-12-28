@@ -364,7 +364,7 @@ It’s ideal when you just need to confirm that a certain value appears somewher
 Add this to your Package.swift:
 ```swift
 dependencies: [
-    .package(url: "https://github.com/will-lumley/AsyncCombine.git", from: "2.2.0")
+    .package(url: "https://github.com/will-lumley/AsyncCombine.git", from: "2.2.2")
 ]
 ```
 

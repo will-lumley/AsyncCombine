@@ -5,7 +5,7 @@
 //  Created by William Lumley on 15/9/2025.
 //
 
-#if os(WASI)
+#if os(WASI) || os(Android)
 import FoundationEssentials
 #else
 import Foundation
